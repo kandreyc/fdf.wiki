@@ -1,9 +1,4 @@
-# Welcome to the fdf wiki!
-
-In this project I discovered the basics of graphic programming, and in particular how
-to place points in space, how to join them with segments and most importantly how to
-observe the scene from a particular viewpoint.  
-  
+## Subject
 **Mandatory part** - 2d representation of 3d coordinates in isometric projection. This is enough for the successful project validation.  
 **Bonus part** - my imagination. Here is a list of bonuses, that I added to my project:  
 * Rotating the map in all 3 axes. Bonus, which includes all types of projections, like parallel, iso, conic etc.  
@@ -16,8 +11,7 @@ observe the scene from a particular viewpoint.
 `miniLibX` ( x-window interface library ).  
 **Allowed functions:**  
 `open`, `read`, `write`, `close`, `malloc`, `free`, `perror`, `strerror`, `exit`.
-***
-
+## Details
 This project is about creating a simplified graphic “wireframe” representation of a relief landscape linking various points
 (x, y, z) via segments. The coordinates of this landscape are stored in a file passed as
 a parameter to program. Here is an simple example:
