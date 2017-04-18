@@ -1,6 +1,9 @@
 # Welcome to the fdf wiki!
 
-
+In this project I discovered the basics of graphic programming, and in particular how
+to place points in space, how to join them with segments and most importantly how to
+observe the scene from a particular viewpoint.  
+  
 **Mandatory part** - 2d representation of 3d coordinates in isometric projection. This is enough for the successful project validation.  
 **Bonus part** - my imagination. Here is a list of bonuses, that I added to my project:  
 * Rotating the map in all 3 axes. Bonus, which includes all types of projections, like parallel, iso, conic etc.  
@@ -29,3 +32,11 @@ Each number on the map corresponds to a point in space:
   
 
 All these points must be connected by lines. For this, I used the Bresenham's line algorithm, which allows me to calculate all the pixels that must be color-coded to form a line between two points in space.
+(img 2)  
+  
+And now it is time for magic, which was achieved with the rotation matrix. Multiplying the rotation matrices around different axes, I got a universal matrix that allowed me to efficiently and quickly calculate/recalculate all points in space. Here is some examples:  
+(img 3+)  
+  
+Some additional features, like real time recalculating/redrawing result image using the keyboard control. Here is some examples:  
+(gif 1+)  
+ 
