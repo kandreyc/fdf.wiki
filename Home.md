@@ -3,7 +3,7 @@
 
 **Mandatory part** - 2d representation of 3d coordinates in isometric projection. This is enough for the successful project validation.  
 **Bonus part** - my imagination. Here is a list of bonuses, that I added to my project:  
-* Rotate the map in all 3 axes. Bonus, which includes all types of projections, like parallel, iso, conic etc.  
+* Rotating the map in all 3 axes. Bonus, which includes all types of projections, like parallel, iso, conic etc.  
 * Real time parameters changing ( such as angle of tilt and rotate ) using the keyboard, with fast recalculating and smooth redrawing scene.
 * Color and gradient support.  
 * The ability to read up to 9 files with maps in the same time, and switch between them in real time ( like tabs ).  
