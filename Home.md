@@ -33,9 +33,15 @@ And now it is time for magic, which was achieved with the rotation matrix. Multi
 ## Map: mars
 ![img 4](https://pp.userapi.com/c639418/v639418165/394f8/dZucbzH7Pvg.jpg)
 The same map, but a little closer look:  
-![img 4.1](https://pp.userapi.com/c639418/v639418165/39824/e1i9ONwycwE.jpg)
+![img 4.1](https://pp.userapi.com/c639418/v639418165/39835/KQAT4hjFbyQ.jpg)
 ## Map: pyramide
 ![img 5](https://pp.userapi.com/c639418/v639418165/39776/muj6JcxfEXY.jpg)
+Let's add some color and gradient:
+## Map: t1
+![img 6](https://pp.userapi.com/c639418/v639418165/3983f/AmOhUtbdXL4.jpg)
+## Map: julia
+![img 7](https://pp.userapi.com/c639418/v639418165/39878/die6jioFOzE.jpg)
 Some additional features, like real time recalculating/redrawing result image using the keyboard control. Here is some examples:  
-(gif 1+)  
+![gif 1](https://github.com/kandreyc/additionalthing/blob/master/04.gif)
+![gif 2](https://github.com/kandreyc/additionalthing/blob/master/07.gif?raw=true)
  
