@@ -27,9 +27,15 @@ Each number on the map corresponds to a point in space:
 All these points must be connected by lines. For this, I used the Bresenham's line algorithm, which allows me to calculate all the pixels that must be color-coded to form a line between two points in space.
 ![img 2](https://pp.userapi.com/c639418/v639418165/394e0/mOG2fy8P7Og.jpg)  
   
-And now it is time for magic, which was achieved with the rotation matrix. Multiplying the rotation matrices around different axes, I got a universal matrix that allowed me to efficiently and quickly calculate/recalculate all points in space. Here is some examples:     
+And now it is time for magic, which was achieved with the rotation matrix. Multiplying the rotation matrices around different axes, I got a universal matrix that allowed me to efficiently and quickly calculate/recalculate all points in space. Here is some examples:  
+## Map: 42
 ![img 3](https://pp.userapi.com/c639418/v639418165/394ea/NviXSJ7YRK8.jpg)
+## Map: mars
 ![img 4](https://pp.userapi.com/c639418/v639418165/394f8/dZucbzH7Pvg.jpg)
+The same map, but a little closer look:  
+![img 4.1](https://pp.userapi.com/c639418/v639418165/39824/e1i9ONwycwE.jpg)
+## Map: pyramide
+![img 5](https://pp.userapi.com/c639418/v639418165/39776/muj6JcxfEXY.jpg)
 Some additional features, like real time recalculating/redrawing result image using the keyboard control. Here is some examples:  
 (gif 1+)  
  
