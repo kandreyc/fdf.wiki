@@ -16,7 +16,7 @@ This project is about creating a simplified graphic “wireframe” representati
 (x, y, z) via segments. The coordinates of this landscape are stored in a file passed as
 a parameter to program. Here is an simple example:
   
-![sample 1](https://pp.userapi.com/c639418/v639418165/394cc/iv5J9ZAy_fQ.jpg)  
+![sample 1](https://pp.userapi.com/c639418/v639418165/394d6/G1w82tAq22Y.jpg)  
   
 Each number on the map corresponds to a point in space:  
   
